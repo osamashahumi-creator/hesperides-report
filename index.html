@@ -1,0 +1,860 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>تقدير موقف استراتيجي — الانتخابات التشريعية الجزائرية 2026 | مركز هيسبيريديس</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@400;500;600;700;800;900&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&family=Amiri:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#070706; --bg-soft:#0d0d0c; --panel:#111110; --panel-2:#15140f;
+  --ink:#ece7da; --ink-soft:#bdb6a4; --ink-dim:#8a8474;
+  --gold:#c9a24b; --gold-bright:#e7c66f; --gold-deep:#9a7b2e; --gold-line:#6e5829;
+  --line:#272219; --red:#bf5640; --green:#5a8f63; --amber:#cf9a3a; --blue:#5b7fa6;
+  --shadow:0 20px 56px rgba(0,0,0,.6);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;
+  background:
+    radial-gradient(1100px 560px at 82% -8%, rgba(201,162,75,.07), transparent 60%),
+    radial-gradient(820px 460px at -8% 26%, rgba(201,162,75,.045), transparent 55%),
+    var(--bg);
+  color:var(--ink); font-family:'IBM Plex Sans Arabic','Noto Kufi Arabic',system-ui,sans-serif;
+  line-height:1.95; font-size:16.5px; -webkit-font-smoothing:antialiased;}
+h1,h2,h3,h4{font-family:'Noto Kufi Arabic',sans-serif;line-height:1.5;margin:0}
+a{color:var(--gold-bright);text-decoration:none}
+a:hover{text-decoration:underline}
+
+.progress{position:fixed;top:0;right:0;height:3px;background:linear-gradient(90deg,var(--gold-bright),var(--gold-deep));width:0;z-index:120;box-shadow:0 0 12px rgba(201,162,75,.6)}
+.topbar{position:fixed;top:0;left:0;right:0;z-index:110;display:flex;align-items:center;justify-content:space-between;
+  padding:9px 20px;background:rgba(7,7,6,.85);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.topbar .brand{display:flex;align-items:center;gap:10px;font-family:'Noto Kufi Arabic';font-weight:700;font-size:13.5px;color:var(--gold)}
+.topbar .brand .dot{width:8px;height:8px;border-radius:50%;background:var(--gold);box-shadow:0 0 10px var(--gold)}
+.navtoggle{cursor:pointer;color:var(--gold);font-size:13px;border:1px solid var(--gold-line);padding:5px 13px;border-radius:20px;background:transparent;font-family:'Noto Kufi Arabic'}
+.navtoggle:hover{background:rgba(201,162,75,.1)}
+.toc-drawer{position:fixed;top:0;right:-340px;width:318px;height:100%;background:var(--bg-soft);border-left:1px solid var(--gold-line);z-index:130;
+  transition:right .35s cubic-bezier(.2,.7,.2,1);overflow-y:auto;padding:68px 16px 30px;box-shadow:-20px 0 60px rgba(0,0,0,.6)}
+.toc-drawer.open{right:0}
+.toc-drawer h4{color:var(--gold);font-size:14.5px;margin-bottom:12px;border-bottom:1px solid var(--gold-line);padding-bottom:8px}
+.toc-drawer a{display:block;color:var(--ink-soft);padding:7px 10px;border-radius:8px;font-size:13px;border-right:2px solid transparent}
+.toc-drawer a:hover{background:rgba(201,162,75,.08);color:var(--gold-bright);border-right-color:var(--gold);text-decoration:none}
+.toc-close{position:absolute;top:14px;left:14px;cursor:pointer;color:var(--ink-dim);font-size:22px;background:none;border:none}
+.overlay{position:fixed;inset:0;background:rgba(0,0,0,.5);z-index:125;opacity:0;pointer-events:none;transition:.3s}
+.overlay.show{opacity:1;pointer-events:auto}
+
+.page{max-width:1060px;margin:0 auto;padding:0 22px}
+.frame{position:relative;background:linear-gradient(180deg,#0a0a09,#060606);
+  border:1.5px solid var(--gold-line);border-radius:6px;margin:24px 0;padding:46px 42px 56px;box-shadow:var(--shadow)}
+.frame::before{content:"";position:absolute;inset:8px;border:1px solid rgba(201,162,75,.26);border-radius:3px;pointer-events:none}
+.pagenum{position:absolute;bottom:15px;left:28px;color:var(--ink-dim);font-size:12.5px}
+.datestamp{position:absolute;top:17px;right:28px;color:var(--ink-soft);font-size:12px;letter-spacing:.5px;font-weight:600}
+
+/* cover */
+.cover{min-height:90vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:48px 36px}
+.crest{width:120px;height:120px;margin-bottom:22px;filter:drop-shadow(0 6px 18px rgba(201,162,75,.3))}
+.cover .org{font-family:'Noto Kufi Arabic';color:var(--gold);font-weight:700;font-size:20px}
+.cover .org-en{color:var(--ink-dim);font-size:11px;letter-spacing:2px;margin-top:6px}
+.cover .rule{width:110px;height:2px;background:linear-gradient(90deg,transparent,var(--gold),transparent);margin:24px auto}
+.cover .kicker{color:var(--ink-soft);font-size:13.5px;letter-spacing:3px;margin-bottom:14px}
+.cover h1{font-size:40px;font-weight:900;color:var(--gold-bright);
+  background:linear-gradient(180deg,#f3e3b6,var(--gold) 55%,#8c6f2c);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;margin:0 0 14px;line-height:1.4}
+@supports not (background-clip:text){.cover h1{-webkit-text-fill-color:var(--gold-bright)}}
+.cover .sub{color:var(--ink-soft);font-size:16.5px;max-width:660px;margin:0 auto;line-height:2}
+.cover .meta{margin-top:30px;display:flex;gap:12px;flex-wrap:wrap;justify-content:center}
+.chip{border:1px solid var(--gold-line);border-radius:30px;padding:7px 17px;color:var(--gold-bright);font-size:12.5px;background:rgba(201,162,75,.05);font-weight:600}
+.cover .countdown{margin-top:24px;display:inline-flex;align-items:center;gap:14px;border:1px solid var(--gold-line);border-radius:10px;padding:11px 22px;background:rgba(201,162,75,.05)}
+.cover .countdown .num{font-size:28px;font-weight:900;color:var(--gold-bright);font-family:'Noto Kufi Arabic'}
+.cover .countdown .lbl{font-size:12.5px;color:var(--ink-soft)}
+.cover .docid{margin-top:26px;color:var(--ink-dim);font-size:11.5px;letter-spacing:1px}
+.disclaimer{margin-top:26px;max-width:600px;color:var(--ink-dim);font-size:12px;border-top:1px solid var(--line);padding-top:15px;line-height:1.9}
+
+/* section heads */
+.sec-head{display:flex;align-items:center;gap:14px;margin:4px 0 24px}
+.sec-head .idx{flex:none;width:44px;height:44px;border-radius:10px;border:1px solid var(--gold-line);
+  display:flex;align-items:center;justify-content:center;color:var(--gold-bright);font-weight:800;font-size:18px;
+  background:linear-gradient(180deg,rgba(201,162,75,.12),transparent);font-family:'Noto Kufi Arabic'}
+.sec-head h2{font-size:25px;color:var(--gold);font-weight:800}
+.sec-head .en{color:var(--ink-dim);font-size:10.5px;letter-spacing:2px;margin-top:3px}
+.lead{color:var(--ink);font-size:16.5px;line-height:2.05}
+p{margin:0 0 15px}
+.muted{color:var(--ink-soft)}
+.eyebrow{color:var(--gold);font-weight:700;font-family:'Noto Kufi Arabic';font-size:15px;margin:24px 0 12px;display:flex;align-items:center;gap:9px}
+.eyebrow::before{content:"";width:7px;height:7px;background:var(--gold);transform:rotate(45deg);flex:none}
+.ornament{display:flex;align-items:center;gap:12px;margin:30px 0;color:var(--gold-line)}
+.ornament::before,.ornament::after{content:"";height:1px;background:linear-gradient(90deg,transparent,var(--gold-line),transparent);flex:1}
+.ornament span{color:var(--gold);transform:rotate(45deg);font-size:10px}
+
+/* tables */
+.tbl-wrap{overflow-x:auto;margin:18px 0;border:1px solid var(--gold-line);border-radius:8px}
+table{width:100%;border-collapse:collapse;font-size:14px;min-width:520px}
+thead th{background:linear-gradient(180deg,#1c1810,#15120b);color:var(--gold-bright);font-family:'Noto Kufi Arabic';
+  font-weight:700;padding:12px 13px;text-align:right;border-bottom:1.5px solid var(--gold-line);font-size:13px;white-space:nowrap}
+tbody td{padding:11px 13px;border-bottom:1px solid var(--line);color:var(--ink-soft);vertical-align:top}
+tbody tr:nth-child(even){background:rgba(255,255,255,.013)}
+tbody tr:hover{background:rgba(201,162,75,.05)}
+tbody tr:last-child td{border-bottom:none}
+td strong,th strong{color:var(--ink)}
+.t-center{text-align:center}
+.num{font-family:'IBM Plex Sans Arabic';font-variant-numeric:tabular-nums;direction:ltr;unicode-bidi:plaintext;display:inline-block}
+
+.b{display:inline-block;padding:2px 11px;border-radius:20px;font-size:11.5px;font-weight:600;white-space:nowrap}
+.b-high{background:rgba(191,86,64,.16);color:#e08a72;border:1px solid rgba(191,86,64,.4)}
+.b-mid{background:rgba(207,154,58,.14);color:#e2b35e;border:1px solid rgba(207,154,58,.4)}
+.b-low{background:rgba(90,143,99,.14);color:#88c293;border:1px solid rgba(90,143,99,.4)}
+.b-neutral{background:rgba(91,127,166,.14);color:#8fb1d6;border:1px solid rgba(91,127,166,.38)}
+.trend-up{color:#e08a72}.trend-down{color:#88c293}.trend-flat{color:var(--ink-dim)}
+
+.grid{display:grid;gap:15px}
+.g2{grid-template-columns:1fr 1fr}.g3{grid-template-columns:1fr 1fr 1fr}.g4{grid-template-columns:repeat(4,1fr)}
+@media(max-width:760px){.g2,.g3,.g4{grid-template-columns:1fr}}
+.card{background:linear-gradient(180deg,var(--panel),#0c0c0b);border:1px solid var(--line);border-radius:12px;padding:18px;position:relative;overflow:hidden}
+.card::after{content:"";position:absolute;top:0;right:0;width:38%;height:2px;background:linear-gradient(90deg,transparent,var(--gold))}
+.card h4{color:var(--gold-bright);font-size:15.5px;margin-bottom:9px;font-weight:700}
+.stat{text-align:center;padding:20px 12px}
+.stat .v{font-size:32px;font-weight:900;font-family:'Noto Kufi Arabic';color:var(--gold-bright);
+  background:linear-gradient(180deg,#f3e3b6,var(--gold));-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+@supports not (background-clip:text){.stat .v{-webkit-text-fill-color:var(--gold-bright)}}
+.stat .l{color:var(--ink-soft);font-size:13px;margin-top:5px}
+.stat .s{color:var(--ink-dim);font-size:11px;margin-top:3px}
+
+.callout{border-right:3px solid var(--gold);background:linear-gradient(270deg,rgba(201,162,75,.06),transparent);
+  padding:15px 19px;border-radius:0 10px 10px 0;margin:18px 0;color:var(--ink);font-size:15.5px}
+.warn{border-right-color:var(--red);background:linear-gradient(270deg,rgba(191,86,64,.08),transparent)}
+.quote{font-family:'Amiri',serif;font-size:19px;color:var(--gold-bright);text-align:center;margin:22px auto;max-width:640px;line-height:1.8;font-style:italic}
+
+/* risk + scenario bars */
+.risk-row{display:grid;grid-template-columns:190px 1fr 54px;align-items:center;gap:13px;padding:8px 0;border-bottom:1px solid var(--line)}
+.risk-row:last-child{border-bottom:none}
+.risk-name{font-size:13.5px;color:var(--ink-soft);font-weight:500}
+.risk-track{height:11px;background:#16140f;border-radius:8px;overflow:hidden;border:1px solid var(--line)}
+.risk-fill{height:100%;width:0;border-radius:8px;transition:width 1.4s cubic-bezier(.2,.8,.2,1)}
+.risk-val{font-weight:800;font-family:'Noto Kufi Arabic';text-align:center;font-size:15.5px}
+@media(max-width:620px){.risk-row{grid-template-columns:115px 1fr 42px;gap:8px}.risk-name{font-size:12px}}
+.scenario{margin:13px 0}
+.scenario .top{display:flex;justify-content:space-between;margin-bottom:6px;font-size:14px}
+.scenario .top b{color:var(--ink)}
+.scenario .pct{color:var(--gold-bright);font-weight:800;font-family:'Noto Kufi Arabic'}
+.sc-track{height:15px;background:#15130e;border-radius:9px;overflow:hidden;border:1px solid var(--line)}
+.sc-fill{height:100%;width:0;border-radius:9px;transition:width 1.6s cubic-bezier(.2,.8,.2,1);
+  background:repeating-linear-gradient(45deg,var(--gold-deep),var(--gold-deep) 8px,var(--gold) 8px,var(--gold) 16px)}
+
+.legend{display:flex;gap:16px;flex-wrap:wrap;margin:13px 0;font-size:12px;color:var(--ink-soft)}
+.legend span{display:flex;align-items:center;gap:6px}
+.legend i{width:13px;height:13px;border-radius:3px;display:inline-block}
+
+.chart-box{background:linear-gradient(180deg,#0b0b0a,#070707);border:1px solid var(--line);border-radius:12px;padding:19px;margin:18px 0}
+.chart-box .ttl{color:var(--gold-bright);font-family:'Noto Kufi Arabic';font-weight:700;font-size:14.5px;margin-bottom:5px}
+.chart-box .cap{color:var(--ink-dim);font-size:11.5px;margin-bottom:13px}
+svg text{font-family:'IBM Plex Sans Arabic',sans-serif}
+
+/* timeline (Black Decade) */
+.tl{position:relative;margin:22px 0;padding-right:30px}
+.tl::before{content:"";position:absolute;right:9px;top:4px;bottom:4px;width:2px;background:linear-gradient(180deg,var(--gold),var(--red) 70%,var(--gold-line))}
+.tl-item{position:relative;padding:0 0 20px 0;margin-right:8px}
+.tl-item::before{content:"";position:absolute;right:-26px;top:5px;width:12px;height:12px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 3px rgba(201,162,75,.18),0 0 10px rgba(201,162,75,.4)}
+.tl-item.dark::before{background:var(--red);box-shadow:0 0 0 3px rgba(191,86,64,.2),0 0 10px rgba(191,86,64,.5)}
+.tl-date{color:var(--gold-bright);font-weight:700;font-size:13.5px;font-family:'Noto Kufi Arabic'}
+.tl-item.dark .tl-date{color:#e08a72}
+.tl-txt{color:var(--ink-soft);font-size:14px;margin-top:2px}
+
+/* diaspora zone cards */
+.zone{display:flex;align-items:center;justify-content:space-between;gap:10px;background:linear-gradient(180deg,var(--panel),#0c0c0b);
+  border:1px solid var(--line);border-radius:10px;padding:13px 15px}
+.zone .zn{color:var(--ink);font-weight:600;font-size:14px}
+.zone .zc{color:var(--ink-dim);font-size:11.5px;margin-top:2px}
+.zone .zs{flex:none;width:40px;height:40px;border-radius:9px;border:1px solid var(--gold-line);display:flex;align-items:center;justify-content:center;
+  color:var(--gold-bright);font-weight:800;font-family:'Noto Kufi Arabic';font-size:17px;background:linear-gradient(180deg,rgba(201,162,75,.13),transparent)}
+
+/* profile */
+.profile{display:flex;gap:15px;align-items:flex-start;background:linear-gradient(180deg,var(--panel),#0c0c0b);
+  border:1px solid var(--line);border-radius:12px;padding:16px;margin:13px 0}
+.profile .ava{flex:none;width:60px;height:60px;border-radius:12px;border:1px solid var(--gold-line);
+  display:flex;align-items:center;justify-content:center;font-size:21px;font-weight:900;color:var(--gold-bright);
+  font-family:'Noto Kufi Arabic';background:linear-gradient(180deg,rgba(201,162,75,.14),transparent)}
+.profile .pn{color:var(--gold-bright);font-weight:700;font-size:15.5px}
+.profile .pr{color:var(--ink-dim);font-size:12px;margin:2px 0 7px}
+.profile .pd{color:var(--ink-soft);font-size:13.5px}
+
+/* refs */
+.refs{counter-reset:r;list-style:none;padding:0;margin:0}
+.refs li{counter-increment:r;padding:11px 14px 11px 0;border-bottom:1px solid var(--line);position:relative;font-size:13px;color:var(--ink-soft)}
+.refs li::before{content:"["counter(r)"]";color:var(--gold);font-weight:700;margin-left:8px;font-family:'IBM Plex Sans Arabic'}
+.refs li:last-child{border-bottom:none}
+.refs .src-meta{display:block;color:var(--ink-dim);font-size:11.5px;margin-top:3px;direction:ltr;text-align:left}
+
+/* ===== academic master timeline ===== */
+.era-band{display:grid;grid-template-columns:repeat(6,1fr);gap:8px;margin:20px 0}
+@media(max-width:760px){.era-band{grid-template-columns:1fr 1fr 1fr}}
+@media(max-width:460px){.era-band{grid-template-columns:1fr 1fr}}
+.era{border:1px solid var(--line);border-radius:10px;padding:12px 10px;text-align:center;background:linear-gradient(180deg,var(--panel),#0b0b0a);position:relative;overflow:hidden}
+.era::before{content:"";position:absolute;top:0;right:0;left:0;height:3px;background:var(--gold)}
+.era.e1::before{background:#6b6657}.era.e2::before{background:#5b7fa6}.era.e3::before{background:#bf5640}
+.era.e4::before{background:#5a8f63}.era.e5::before{background:#c9a24b}.era.e6::before{background:#e7c66f}
+.era .ey{color:var(--gold-bright);font-family:'Noto Kufi Arabic';font-weight:800;font-size:13px}
+.era .el{color:var(--ink-soft);font-size:11px;margin-top:4px;line-height:1.5}
+
+.consti{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin:16px 0}
+@media(max-width:760px){.consti{grid-template-columns:1fr 1fr 1fr}}
+@media(max-width:460px){.consti{grid-template-columns:1fr 1fr}}
+.consti .cc{border:1px solid var(--gold-line);border-radius:10px;padding:12px 10px;text-align:center;background:linear-gradient(180deg,rgba(201,162,75,.07),#0b0b0a)}
+.consti .cc .cy{color:var(--gold-bright);font-weight:800;font-family:'Noto Kufi Arabic';font-size:18px}
+.consti .cc .ct{color:var(--ink-soft);font-size:11px;margin-top:5px;line-height:1.55}
+
+/* dual-track type-coded timeline */
+.mtl{position:relative;margin:8px 0;padding-right:34px}
+.mtl::before{content:"";position:absolute;right:11px;top:6px;bottom:6px;width:2px;background:linear-gradient(180deg,#6b6657 0%,#5b7fa6 22%,#bf5640 40%,#5a8f63 64%,#c9a24b 88%,#e7c66f 100%)}
+.mtl-item{position:relative;padding:0 0 18px 0;margin-right:10px;display:grid;grid-template-columns:64px 1fr;gap:12px;align-items:start}
+.mtl-item::before{content:"";position:absolute;right:-28px;top:6px;width:13px;height:13px;border-radius:50%;border:2px solid var(--bg);box-shadow:0 0 9px rgba(201,162,75,.35)}
+.mtl-item.t-const::before{background:var(--gold)}
+.mtl-item.t-elec::before{background:#5b7fa6}
+.mtl-item.t-pol::before{background:#bf5640}
+.mtl-yr{font-family:'Noto Kufi Arabic';font-weight:800;font-size:15px;color:var(--gold-bright);text-align:left;padding-top:1px;direction:ltr}
+.mtl-c{color:var(--ink)}
+.mtl-c .mh{font-weight:700;color:var(--ink);font-size:14.5px;font-family:'Noto Kufi Arabic'}
+.mtl-c .mt{color:var(--ink-soft);font-size:13.5px;margin-top:2px}
+.mtl-c .tag{display:inline-block;font-size:10.5px;padding:1px 9px;border-radius:20px;margin-bottom:4px;font-weight:600}
+.tag.tc{background:rgba(201,162,75,.14);color:var(--gold-bright);border:1px solid var(--gold-line)}
+.tag.te{background:rgba(91,127,166,.14);color:#8fb1d6;border:1px solid rgba(91,127,166,.4)}
+.tag.tp{background:rgba(191,86,64,.14);color:#e08a72;border:1px solid rgba(191,86,64,.4)}
+@media(max-width:560px){.mtl-item{grid-template-columns:50px 1fr;gap:8px}.mtl-yr{font-size:13px}}
+
+.foot{text-align:center;color:var(--ink-dim);font-size:12px;padding:28px 20px 48px;line-height:2}
+.foot .rule{width:80px;height:1px;background:var(--gold-line);margin:0 auto 15px}
+::selection{background:rgba(201,162,75,.3);color:#fff}
+@media print{.topbar,.toc-drawer,.overlay,.progress,.navtoggle{display:none}.frame{box-shadow:none;break-inside:avoid}}
+</style>
+</head>
+<body>
+<div class="progress" id="prog"></div>
+<div class="topbar">
+  <div class="brand"><span class="dot"></span>مركز هيسبيريديس للدراسات الأمنية والاستراتيجية</div>
+  <button class="navtoggle" onclick="openTOC()">☰ المحتويات</button>
+</div>
+<div class="overlay" id="ov" onclick="closeTOC()"></div>
+<nav class="toc-drawer" id="toc">
+  <button class="toc-close" onclick="closeTOC()">×</button>
+  <h4>فهرس التقرير</h4>
+  <a href="#history">1 · من الاستقلال إلى 2026: تطور القوانين والانتخابات</a>
+  <a href="#intro">2 · العشرية السوداء وإرثها</a>
+  <a href="#summary">3 · الملخص التنفيذي</a>
+  <a href="#rules">4 · الإطار الدستوري وقواعد 2026</a>
+  <a href="#baseline">5 · خط الأساس: نتائج 2021</a>
+  <a href="#diaspora">6 · دائرة الجالية بالخارج (12 مقعداً)</a>
+  <a href="#landscape">7 · المشهد التنافسي وعودة المعارضة</a>
+  <a href="#exclusion">8 · أزمة الإقصاء والمادة 200</a>
+  <a href="#chances">9 · تحليل فرص الأحزاب</a>
+  <a href="#msp">10 · حركة مجتمع السلم</a>
+  <a href="#independents">11 · المستقلون: المتغير الحاسم</a>
+  <a href="#risk">12 · مؤشرات المخاطر الانتخابية</a>
+  <a href="#scenarios">13 · السيناريوهات ومؤشرات المتابعة</a>
+  <a href="#refs">14 · المراجع</a>
+
+</nav>
+<!-- ===== COVER ===== -->
+
+<div class="page">
+<section class="frame cover">
+  <svg class="crest" viewBox="0 0 120 120" fill="none">
+    <defs><linearGradient id="cg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f3e3b6"/><stop offset="1" stop-color="#9a7b2e"/></linearGradient></defs>
+    <circle cx="60" cy="60" r="56" stroke="url(#cg)" stroke-width="2"/>
+    <circle cx="60" cy="60" r="48" stroke="#6e5829" stroke-width="1"/>
+    <path d="M38 76 V52 l22-16 22 16 V76" stroke="url(#cg)" stroke-width="2.4" fill="none" stroke-linejoin="round"/>
+    <path d="M38 52 h44" stroke="url(#cg)" stroke-width="2.4"/>
+    <line x1="46" y1="76" x2="46" y2="56" stroke="url(#cg)" stroke-width="2"/><line x1="54" y1="76" x2="54" y2="56" stroke="url(#cg)" stroke-width="2"/>
+    <line x1="66" y1="76" x2="66" y2="56" stroke="url(#cg)" stroke-width="2"/><line x1="74" y1="76" x2="74" y2="56" stroke="url(#cg)" stroke-width="2"/>
+    <path d="M30 84 q30 10 60 0" stroke="url(#cg)" stroke-width="2" fill="none"/>
+    <text x="60" y="103" text-anchor="middle" fill="#c9a24b" font-size="9" font-family="Noto Kufi Arabic" font-weight="700">هيسبيريديس</text>
+  </svg>
+  <div class="org">مركز هيسبيريديس للدراسات الأمنية والاستراتيجية</div>
+  <div class="org-en">HESPERIDES CENTRE FOR SECURITY &amp; STRATEGIC STUDIES</div>
+  <div class="rule"></div>
+  <div class="kicker">تقدير موقف استراتيجي · إصدار ما قبل الاقتراع</div>
+  <h1>الانتخابات التشريعية الجزائرية 2026</h1>
+  <div class="sub">من إرث العشرية السوداء إلى صناديق الثاني من يوليو:<br>قراءة في موازين القوى، قواعد المنافسة، وعودة المعارضة</div>
+  <div class="countdown">
+    <div><div class="num"><span id="cdays">5</span></div><div class="lbl">أيام حتى الاقتراع</div></div>
+    <div style="width:1px;height:34px;background:var(--gold-line)"></div>
+    <div><div class="num">2</div><div class="lbl">يوليو 2026 · الخميس</div></div>
+  </div>
+  <div class="meta">
+    <span class="chip">المجلس الشعبي الوطني</span>
+    <span class="chip">407 مقعد</span>
+    <span class="chip">~24 مليون ناخب</span>
+    <span class="chip">12 مقعداً للجالية</span>
+  </div>
+  <div class="docid">رقم الوثيقة: HCSS/DZ/SR-2026-06 · تاريخ الإصدار: 27 يونيو 2026</div>
+  <div class="disclaimer">تقرير تحليلي معدّ وفق منهجية المصادر المفتوحة (OSINT). يميّز بدقة بين الوقائع الموثقة والتحليل المستنتج والتقدير الاحتمالي. مهمته المتابعة والتحليل لا إصدار توصيات، ولا يقدّم نتائج مسبقة أو أرقام مقاعد قطعية.</div>
+</section>
+</div>
+
+<div class="page">
+<section class="frame" id="history">
+  <div class="datestamp">27 / 06 / 2026</div>
+  <div class="sec-head"><div class="idx">1</div><div><h2>من الاستقلال إلى صناديق 2026: تطور القوانين والانتخابات</h2><div class="en">FROM INDEPENDENCE TO 2026 · CONSTITUTIONAL &amp; ELECTORAL EVOLUTION</div></div></div>
+
+  <p class="lead">يقدّم هذا القسم خطاً زمنياً مرجعياً يرصد تطور النظام السياسي الجزائري منذ استقلال 1962، عبر دساتيره الخمسة وتعديلاتها، ومحطاته الانتخابية الكبرى، ومنعطفاته السياسية والأمنية. وصف الباحثون الدساتير الجزائرية بأنها «دساتير أزمة»، إذ يولد كل دستور لمعالجة أزمة، فيمهّد بدوره لأخرى — وهو النمط الذي يفسّر استمرار إعادة هندسة قواعد اللعبة حتى تعديل 2026.</p>
+
+  <div class="eyebrow">المراحل السياسية الكبرى</div>
+  <div class="era-band">
+    <div class="era e1"><div class="ey">1962–1988</div><div class="el">بناء الدولة والحزب الواحد</div></div>
+    <div class="era e2"><div class="ey">1989–1991</div><div class="el">الانفتاح والتعددية</div></div>
+    <div class="era e3"><div class="ey">1992–1999</div><div class="el">العشرية السوداء</div></div>
+    <div class="era e4"><div class="ey">1999–2019</div><div class="el">الاستقرار والمصالحة</div></div>
+    <div class="era e5"><div class="ey">2019–2024</div><div class="el">الحراك والجمهورية الجديدة</div></div>
+    <div class="era e6"><div class="ey">2024–2026</div><div class="el">دورة التجديد البرلماني</div></div>
+  </div>
+
+  <div class="eyebrow">دساتير الجزائر الخمسة في سطور</div>
+  <div class="consti">
+    <div class="cc"><div class="cy">1963</div><div class="ct">أول دستور؛ نظام اشتراكي وحزب واحد ورئيس قوي</div></div>
+    <div class="cc"><div class="cy">1976</div><div class="ct">دستور بومدين؛ تكريس الاشتراكية (عُدّل 1979/1980/1988)</div></div>
+    <div class="cc"><div class="cy">1989</div><div class="ct">إقرار التعددية الحزبية وحرية الصحافة والجمعيات</div></div>
+    <div class="cc"><div class="cy">1996</div><div class="ct">برلمان بغرفتين وعهدتان رئاسيتان (عُدّل 2002/2008/2016)</div></div>
+    <div class="cc"><div class="cy">2020</div><div class="ct">دستور ما بعد الحراك؛ تثبيت تحديد العهدات وإصلاحات</div></div>
+  </div>
+
+  <div class="legend" style="margin:18px 0 10px">
+    <span><i style="background:#c9a24b"></i> محطة دستورية / قانونية</span>
+    <span><i style="background:#5b7fa6"></i> محطة انتخابية</span>
+    <span><i style="background:#bf5640"></i> منعطف سياسي / أمني</span>
+  </div>
+
+  <div class="mtl">
+    <div class="mtl-item t-pol"><div class="mtl-yr">1962</div><div class="mtl-c"><span class="tag tp">منعطف</span><div class="mh">الاستقلال وأحمد بن بلة</div><div class="mt">استقلال الجزائر عن فرنسا، وتولّي أحمد بن بلة أول رئاسة للبلاد بقيادة جبهة التحرير الوطني الحزب الوحيد.</div></div></div>
+    <div class="mtl-item t-const"><div class="mtl-yr">1963</div><div class="mtl-c"><span class="tag tc">دستور</span><div class="mh">أول دستور للجمهورية</div><div class="mt">استفتاء سبتمبر 1963 يقرّ نظاماً اشتراكياً بحزب واحد ورئيس قوي؛ لم يُعمَّر طويلاً قبل تجميده.</div></div></div>
+    <div class="mtl-item t-pol"><div class="mtl-yr">1965</div><div class="mtl-c"><span class="tag tp">منعطف</span><div class="mh">انقلاب هواري بومدين</div><div class="mt">في 19 يونيو 1965 يقود بومدين انقلاباً على بن بلة، فيُجمَّد الدستور وتُحكم البلاد بمجلس الثورة والمراسيم لإحدى عشرة سنة.</div></div></div>
+    <div class="mtl-item t-const"><div class="mtl-yr">1976</div><div class="mtl-c"><span class="tag tc">ميثاق ودستور</span><div class="mh">الميثاق الوطني ودستور بومدين</div><div class="mt">بعد الميثاق الوطني (استفتاء يونيو)، يُقرّ دستور 19 نوفمبر 1976 المكرّس للاشتراكية والحزب الواحد؛ ويُنتخب بومدين رئيساً.</div></div></div>
+    <div class="mtl-item t-pol"><div class="mtl-yr">1978–79</div><div class="mtl-c"><span class="tag tp">منعطف</span><div class="mh">وفاة بومدين وعهد الشاذلي</div><div class="mt">وفاة بومدين ديسمبر 1978، وتولّي الشاذلي بن جديد الرئاسة 1979؛ ويُستحدث منصب الوزير الأول بتعديل 1979.</div></div></div>
+    <div class="mtl-item t-pol"><div class="mtl-yr">1988</div><div class="mtl-c"><span class="tag tp">منعطف</span><div class="mh">أحداث أكتوبر 1988</div><div class="mt">احتجاجات شعبية عنيفة على خلفية أزمة اقتصادية تدفع نحو إصلاحات سياسية جذرية وتعديل دستوري تمهيدي.</div></div></div>
+    <div class="mtl-item t-const"><div class="mtl-yr">1989</div><div class="mtl-c"><span class="tag tc">دستور</span><div class="mh">دستور التعددية</div><div class="mt">دستور 23 فبراير 1989 ينهي عهد الحزب الواحد ويقرّ التعددية الحزبية والنقابية وحرية الصحافة لأول مرة.</div></div></div>
+    <div class="mtl-item t-elec"><div class="mtl-yr">1990</div><div class="mtl-c"><span class="tag te">انتخابات</span><div class="mh">أول محليات تعددية حرة</div><div class="mt">في 12 يونيو 1990 تكتسح الجبهة الإسلامية للإنقاذ بنحو 54% في أول اقتراع حر منذ الاستقلال.</div></div></div>
+    <div class="mtl-item t-elec"><div class="mtl-yr">1991</div><div class="mtl-c"><span class="tag te">انتخابات</span><div class="mh">الدور الأول للتشريعيات</div><div class="mt">في 26 ديسمبر 1991 تفوز الجبهة بـ188 مقعداً مقابل 25 لجبهة القوى الاشتراكية و16 لجبهة التحرير.</div></div></div>
+    <div class="mtl-item t-pol"><div class="mtl-yr">1992</div><div class="mtl-c"><span class="tag tp">منعطف</span><div class="mh">إيقاف المسار الانتخابي</div><div class="mt">استقالة الشاذلي وتأسيس المجلس الأعلى للدولة وحلّ الجبهة وإعلان الطوارئ؛ اغتيال بوضياف في يونيو، وبدء العشرية السوداء.</div></div></div>
+    <div class="mtl-item t-elec"><div class="mtl-yr">1995</div><div class="mtl-c"><span class="tag te">انتخابات</span><div class="mh">رئاسيات اليمين زروال</div><div class="mt">انتخابات رئاسية تعددية لاستعادة الشرعية المؤسسية في ذروة النزاع المسلح.</div></div></div>
+    <div class="mtl-item t-const"><div class="mtl-yr">1996</div><div class="mtl-c"><span class="tag tc">دستور</span><div class="mh">دستور الغرفتين والعهدتين</div><div class="mt">استفتاء 28 نوفمبر 1996 يستحدث مجلس الأمة (غرفة ثانية)، ويحصر الرئاسة في عهدتين، ويعتمد التمثيل النسبي.</div></div></div>
+    <div class="mtl-item t-elec"><div class="mtl-yr">1997</div><div class="mtl-c"><span class="tag te">انتخابات</span><div class="mh">أول تشريعيات بعد الأزمة</div><div class="mt">فوز التجمع الوطني الديمقراطي حديث التأسيس وسط اتهامات بالتزوير؛ أول برلمان بغرفتين.</div></div></div>
+    <div class="mtl-item t-pol"><div class="mtl-yr">1999</div><div class="mtl-c"><span class="tag tp">منعطف</span><div class="mh">بوتفليقة وقانون الوئام المدني</div><div class="mt">انتخاب بوتفليقة رئيساً، والمصادقة على «قانون الوئام المدني» باستفتاء 16 سبتمبر 1999، بداية طيّ صفحة العنف.</div></div></div>
+    <div class="mtl-item t-const"><div class="mtl-yr">2002</div><div class="mtl-c"><span class="tag tc">تعديل</span><div class="mh">الأمازيغية لغة وطنية</div><div class="mt">أول تعديل في عهد بوتفليقة يدسترُ تمازيغت لغة وطنية؛ وتفوز جبهة التحرير في تشريعيات مايو بـ199 مقعداً.</div></div></div>
+    <div class="mtl-item t-pol"><div class="mtl-yr">2005</div><div class="mtl-c"><span class="tag tp">منعطف</span><div class="mh">ميثاق السلم والمصالحة</div><div class="mt">استفتاء يكرّس المصالحة الوطنية ويغلق حقبة العشرية السوداء رسمياً.</div></div></div>
+    <div class="mtl-item t-const"><div class="mtl-yr">2008</div><div class="mtl-c"><span class="tag tc">تعديل</span><div class="mh">فتح العهدات الرئاسية</div><div class="mt">تعديل يلغي تحديد العهدتين، ما أتاح لبوتفليقة الترشّح لولايات إضافية (انتُخب 2009 و2014).</div></div></div>
+    <div class="mtl-item t-elec"><div class="mtl-yr">2012</div><div class="mtl-c"><span class="tag te">انتخابات</span><div class="mh">رقم قياسي لجبهة التحرير</div><div class="mt">تحصد الجبهة 221 مقعداً؛ وتراجع الإسلاميين رغم موجة «الربيع العربي» الإقليمية.</div></div></div>
+    <div class="mtl-item t-const"><div class="mtl-yr">2016</div><div class="mtl-c"><span class="tag tc">تعديل</span><div class="mh">إعادة تحديد العهدات</div><div class="mt">تعديل 6 فبراير 2016 يعيد حصر الرئاسة في عهدتين، ويرقّي الأمازيغية إلى لغة رسمية.</div></div></div>
+    <div class="mtl-item t-pol"><div class="mtl-yr">2019</div><div class="mtl-c"><span class="tag tp">منعطف</span><div class="mh">الحراك الشعبي والتغيير</div><div class="mt">حراك فبراير الرافض لولاية خامسة لبوتفليقة يدفعه للاستقالة في أبريل؛ وانتخاب عبد المجيد تبون رئيساً في ديسمبر.</div></div></div>
+    <div class="mtl-item t-const"><div class="mtl-yr">2020</div><div class="mtl-c"><span class="tag tc">دستور</span><div class="mh">دستور الجمهورية الجديدة</div><div class="mt">استفتاء 1 نوفمبر 2020 يقرّ دستوراً جديداً بعد الحراك، مع تثبيت تحديد العهدات وإصلاحات في توازن السلطات.</div></div></div>
+    <div class="mtl-item t-elec"><div class="mtl-yr">2021</div><div class="mtl-c"><span class="tag te">انتخابات</span><div class="mh">تشريعيات ما بعد الحراك</div><div class="mt">جبهة التحرير أولاً بـ98 مقعداً، وصعود المستقلين (84)؛ ومشاركة قياسية الانخفاض بلغت 23% — الأدنى تاريخياً.</div></div></div>
+    <div class="mtl-item t-elec"><div class="mtl-yr">2024</div><div class="mtl-c"><span class="tag te">انتخابات</span><div class="mh">إعادة انتخاب تبون</div><div class="mt">فوز عبد المجيد تبون بولاية ثانية بنسبة 84.30% بحسب المحكمة الدستورية.</div></div></div>
+    <div class="mtl-item t-const"><div class="mtl-yr">2026</div><div class="mtl-c"><span class="tag tc">قانون</span><div class="mh">تعديل تقني وقانون انتخابي جديد</div><div class="mt">تعديل دستوري تقني (مارس) وقانون دوائر جديد (أبريل) يضبط 407 مقاعد (395+12) ويعيد هيكلة السلطة المستقلة وقواعد الترشّح.</div></div></div>
+    <div class="mtl-item t-elec"><div class="mtl-yr">2026</div><div class="mtl-c"><span class="tag te">انتخابات</span><div class="mh">تشريعيات 2 يوليو</div><div class="mt">تجديد المجلس الشعبي الوطني وسط عودة المعارضة التاريخية ورهان مفتوح على نسبة المشاركة.</div></div></div>
+  </div>
+
+  <div class="chart-box">
+    <div class="ttl">انحدار المشاركة في التشريعيات (1997–2021)</div>
+    <div class="cap">نسب المشاركة الرسمية — المصدر: السلطة المستقلة للانتخابات / IPU</div>
+    <svg viewBox="0 0 600 220" width="100%">
+      <g stroke="#222019" stroke-width="1">
+        <line x1="55" y1="30" x2="575" y2="30"/><line x1="55" y1="75" x2="575" y2="75"/><line x1="55" y1="120" x2="575" y2="120"/><line x1="55" y1="165" x2="575" y2="165"/>
+      </g>
+      <g fill="#8a8474" font-size="10.5" text-anchor="end"><text x="48" y="34">70%</text><text x="48" y="79">50%</text><text x="48" y="124">30%</text><text x="48" y="169">10%</text></g>
+      <polyline points="100,40 195,84 290,108 385,90 480,109 545,144" fill="none" stroke="#c9a24b" stroke-width="2.5"/>
+      <g fill="#c9a24b">
+        <circle cx="100" cy="40" r="4"/><circle cx="195" cy="84" r="4"/><circle cx="290" cy="108" r="4"/><circle cx="385" cy="90" r="4"/><circle cx="480" cy="109" r="4"/><circle cx="545" cy="144" r="5" fill="#bf5640"/>
+      </g>
+      <g fill="#ece7da" font-size="11" font-weight="700" text-anchor="middle">
+        <text x="100" y="30">~66%</text><text x="195" y="74">46%</text><text x="290" y="98">~36%</text><text x="385" y="80">43%</text><text x="480" y="99">35%</text><text x="545" y="135" fill="#e08a72">23%</text>
+      </g>
+      <g fill="#bdb6a4" font-size="11" text-anchor="middle"><text x="100" y="195">1997</text><text x="195" y="195">2002</text><text x="290" y="195">2007</text><text x="385" y="195">2012</text><text x="480" y="195">2017</text><text x="545" y="195">2021</text></g>
+    </svg>
+    <p class="muted" style="font-size:12.5px;margin:6px 0 0">باستثناء اقتراع 1991 الملغى، هيمن حزبا الموالاة على كل التشريعيات منذ 1997، وتراجعت المشاركة من نحو الثلثين إلى الربع تقريباً، ما يضخّم وزن القواعد المنظمة على حساب الكتلة الصامتة.</p>
+  </div>
+
+  <div class="callout">القراءة المركّبة لهذا المسار تكشف ثابتاً بنيوياً: كل موجة انفتاح (1989) أو إصلاح (1996، 2016، 2020) جاءت استجابةً لأزمة، وأُديرت ضمن إطار يحافظ على توازنات النظام. وتعديل 2026 امتداد لهذا المنطق — إعادة ضبط دقيقة لقواعد التمثيل قبيل الاقتراع، لا قطيعة معها.</div>
+
+  <div class="pagenum">1</div>
+</section>
+</div>
+
+<div class="page">
+<section class="frame" id="intro">
+  <div class="datestamp">27 / 06 / 2026</div>
+  <div class="sec-head"><div class="idx">2</div><div><h2>مقدمة تاريخية: العشرية السوداء وإرثها السياسي</h2><div class="en">HISTORICAL CONTEXT · THE BLACK DECADE</div></div></div>
+
+  <p class="lead">لا يمكن قراءة أي استحقاق انتخابي جزائري بمعزل عن الجرح المؤسس الذي شكّل وعي الدولة والمجتمع معاً: العشرية السوداء. فالحساسية المفرطة تجاه الإسلام السياسي، ومنطق «الاستقرار قبل كل شيء»، ومكانة الجيش بوصفه ضامناً للنظام، كلها مفاهيم وُلدت من رحم تلك الحقبة الدامية، وما زالت تُلقي بظلالها على اقتراع 2026.</p>
+
+  <p>انطلقت الشرارة من <strong>أحداث أكتوبر 1988</strong>، حين خرجت احتجاجات شعبية عارمة على خلفية أزمة اقتصادية خانقة وارتفاع البطالة. استجابت السلطة بتعديل دستوري في نوفمبر 1988 أنهى احتكار جبهة التحرير الوطني للحياة السياسية وفتح الباب أمام التعددية الحزبية. وفي 1989 تأسست نحو عشرين حزباً، بينها <strong>الجبهة الإسلامية للإنقاذ (FIS)</strong> بقيادة عباسي مدني وعلي بلحاج.</p>
+
+  <div class="quote">«إذا قالوا انتخاب انتخبنا، وإذا قالوا جهاد جاهدنا»<br><span style="font-size:13px;color:var(--ink-dim);font-style:normal;font-family:'IBM Plex Sans Arabic'">— عبارة نُسبت إلى عباسي مدني، اعتُبرت لاحقاً منعطفاً في تصعيد المواجهة</span></div>
+
+  <p>في أول انتخابات محلية حرة (12 يونيو 1990) اكتسحت الجبهة المشهد بنحو 54% من الأصوات. ثم جاءت الصدمة الكبرى في الدور الأول من التشريعيات يوم <strong>26 ديسمبر 1991</strong>، حين حصدت الجبهة 188 مقعداً مقابل 25 لجبهة القوى الاشتراكية و16 فقط لجبهة التحرير الوطني الحاكم. أمام هذا الفوز الساحق، تدخّل الجيش وأوقف المسار الانتخابي.</p>
+
+  <div class="eyebrow">تسلسل الانهيار (1991–2002)</div>
+  <div class="tl">
+    <div class="tl-item"><div class="tl-date">26 ديسمبر 1991</div><div class="tl-txt">الدور الأول للتشريعيات: فوز الجبهة الإسلامية للإنقاذ بـ188 مقعداً في أول اقتراع تعددي حر.</div></div>
+    <div class="tl-item dark"><div class="tl-date">11–12 يناير 1992</div><div class="tl-txt">إجبار الرئيس الشاذلي بن جديد على الاستقالة، وإيقاف المسار الانتخابي بعد 17 يوماً من إعلان النتائج.</div></div>
+    <div class="tl-item dark"><div class="tl-date">14 يناير 1992</div><div class="tl-txt">تأسيس «المجلس الأعلى للدولة» برئاسة محمد بوضياف لملء الفراغ الدستوري.</div></div>
+    <div class="tl-item dark"><div class="tl-date">فبراير 1992</div><div class="tl-txt">إعلان حالة الطوارئ وحلّ الجبهة الإسلامية للإنقاذ واعتقال قادتها.</div></div>
+    <div class="tl-item dark"><div class="tl-date">29 يونيو 1992</div><div class="tl-txt">اغتيال الرئيس محمد بوضياف، وانزلاق البلاد إلى دوامة العنف المفتوح.</div></div>
+    <div class="tl-item dark"><div class="tl-date">1992–1998</div><div class="tl-txt">ذروة الحرب الأهلية: ظهور «الجماعة الإسلامية المسلحة» و«الجيش الإسلامي للإنقاذ»، ومجازر طالت قرى بأكملها.</div></div>
+    <div class="tl-item"><div class="tl-date">16 سبتمبر 1999</div><div class="tl-txt">المصادقة على «قانون الوئام المدني» عبر استفتاء، بداية مسار طي صفحة العنف في عهد بوتفليقة.</div></div>
+    <div class="tl-item"><div class="tl-date">2005</div><div class="tl-txt">«ميثاق السلم والمصالحة الوطنية» الذي رسّخ المصالحة وأغلق الحقبة رسمياً.</div></div>
+  </div>
+
+  <div class="grid g3" style="margin:20px 0">
+    <div class="card stat" style="background:linear-gradient(180deg,rgba(191,86,64,.1),#0c0c0b)"><div class="v" style="background:linear-gradient(180deg,#e08a72,#bf5640);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent">150–200<span style="font-size:16px"> ألف</span></div><div class="l">قتيل (تقديرات شبه رسمية)</div></div>
+    <div class="card stat"><div class="v">~20 ألف</div><div class="l">مختفٍ قسراً</div><div class="s">جرح لم يُغلق بالكامل</div></div>
+    <div class="card stat"><div class="v">~10</div><div class="l">سنوات من النزاع</div><div class="s">1992 – 2002</div></div>
+  </div>
+
+  <p>انتهت الحرب بانتصار الدولة عسكرياً وبمسار مصالحة سياسي، لكن ثمنها كان باهظاً: عشرات الآلاف من الضحايا، ومنع الجبهة الإسلامية للإنقاذ نهائياً من العمل السياسي، وترسيخ عقيدة أمنية تجعل من تجنّب تكرار «السيناريو» هاجساً دائماً. هذا الإرث هو المفتاح لفهم لماذا تُدار الانتخابات اللاحقة ضمن إطار مضبوط يحدّ من المفاجآت، ولماذا يحمل جزء من المجتمع حساسية تاريخية تجاه الإسلام السياسي، وهي عوامل ستظل حاضرة في حسابات اقتراع 2026.</p>
+
+  <div class="pagenum">2</div>
+</section>
+</div>
+
+<div class="page">
+<section class="frame" id="summary">
+  <div class="datestamp">27 / 06 / 2026</div>
+  <div class="sec-head"><div class="idx">3</div><div><h2>الملخص التنفيذي</h2><div class="en">EXECUTIVE SUMMARY</div></div></div>
+
+  <p class="lead">تجري تشريعيات 2 يوليو 2026 لتجديد كامل المجلس الشعبي الوطني (407 مقاعد، منها 395 داخلياً و12 للجالية بالخارج)، في سياق تحكمه ثلاث ديناميات: استمرار منطق الاستقرار المؤسسي الموروث عن العشرية السوداء، أزمة ثقة شعبية تجلّت في مشاركة قياسية الانخفاض (23% في 2021)، وعودة لافتة لكتل المعارضة التاريخية بعد سنوات من المقاطعة.</p>
+
+  <div class="grid g4" style="margin:22px 0">
+    <div class="card stat"><div class="v">407</div><div class="l">إجمالي المقاعد</div><div class="s">الأغلبية = 204</div></div>
+    <div class="card stat"><div class="v">~24M</div><div class="l">ناخب داخل الوطن</div><div class="s">+ 854 ألف بالخارج</div></div>
+    <div class="card stat"><div class="v">~10.7K</div><div class="l">مترشح إجمالاً</div><div class="s">عبر 854 قائمة</div></div>
+    <div class="card stat"><div class="v">12</div><div class="l">مقعداً للجالية</div><div class="s">رُفعت من 8</div></div>
+  </div>
+
+  <div class="eyebrow">الأحكام الجوهرية</div>
+  <div class="grid g2">
+    <div class="card"><h4>برلمان مجزّأ هو الأرجح</h4><p class="muted" style="margin:0;font-size:14px">النظام النسبي بالقوائم المفتوحة وتعدد القوائم يجعلان بلوغ أي حزب 204 مقاعد منفرداً <span class="b b-low">مستبعداً</span>؛ الأغلبية ستُبنى بعد الاقتراع عبر الائتلافات.</p></div>
+    <div class="card"><h4>هيمنة محتملة لأحزاب السلطة</h4><p class="muted" style="margin:0;font-size:14px">جبهة التحرير الوطني مرشّحة للصدارة بفضل شبكاتها، يليها التجمع الوطني الديمقراطي وجبهة المستقبل وحركة البناء ضمن <span class="b b-neutral">كتلة الموالاة</span>.</p></div>
+    <div class="card"><h4>المستقلون كتلة حاسمة</h4><p class="muted" style="margin:0;font-size:14px">حصدوا 84 مقعداً في 2021؛ يظلون <span class="b b-high">الخزان الأكبر</span> لأي أغلبية لاحقة، ويمنعون أي حزب من السيطرة المنفردة.</p></div>
+    <div class="card"><h4>عودة المعارضة دون قلب الموازين</h4><p class="muted" style="margin:0;font-size:14px">عودة FFS وحزب العمال وRCD وجبهة العدالة والتنمية توسّع التعددية، لكن أثرها <span class="b b-mid">رمزي وبرنامجي</span> أكثر منه عددياً.</p></div>
+    <div class="card"><h4>المشاركة هي الرهان الأكبر</h4><p class="muted" style="margin:0;font-size:14px">العزوف <span class="b b-high">العامل الحاسم</span>؛ المشاركة الضعيفة تخدم الأحزاب المنظمة والشبكات المحلية، وتضيّق قاعدة الشرعية.</p></div>
+    <div class="card"><h4>أزمة الإقصاء تظلّل المشهد</h4><p class="muted" style="margin:0;font-size:14px">استبعاد مئات المترشحين بموجب المادة 200 («شبهة المال الفاسد») طال كل الأطياف وأثار <span class="b b-mid">نقاشاً</span> حول النزاهة.</p></div>
+  </div>
+
+  <div class="callout">حركة مجتمع السلم تملك أوراق قوة حقيقية وفرصة واقعية للبقاء ضمن أكبر ثلاث كتل، لكنها أقرب إلى لاعب ترجيح ومعارضة محافظة منظمة منها إلى حزب أغلبية منفردة؛ القفزة من 65 مقعداً إلى 204 لا تدعمها المعطيات.</div>
+
+  <div class="pagenum">3</div>
+</section>
+</div>
+
+<div class="page">
+<section class="frame" id="rules">
+  <div class="datestamp">27 / 06 / 2026</div>
+  <div class="sec-head"><div class="idx">4</div><div><h2>الإطار الدستوري وقواعد اقتراع 2026</h2><div class="en">CONSTITUTIONAL FRAMEWORK &amp; RULES</div></div></div>
+
+  <p class="lead">يُنتخب المجلس الشعبي الوطني بالتمثيل النسبي بالقوائم المفتوحة، مع تصويت تفضيلي دون مزج، وعتبة 5% من الأصوات في الدائرة. وقد أُعيد ضبط الخريطة الانتخابية بقانون الدوائر الصادر في أبريل 2026 استناداً إلى تعداد 2022، فاستقر إجمالي المقاعد عند <strong>407 مقعداً: 395 موزعة على الدوائر الداخلية + 12 مقعداً للجالية بالخارج</strong>.</p>
+
+  <div class="grid g4" style="margin:20px 0">
+    <div class="card stat"><div class="v">395</div><div class="l">مقعداً داخلياً</div><div class="s">59 دائرة</div></div>
+    <div class="card stat"><div class="v">12</div><div class="l">مقعداً للجالية</div><div class="s">رُفعت من 8</div></div>
+    <div class="card stat"><div class="v">5%</div><div class="l">العتبة في الدائرة</div></div>
+    <div class="card stat"><div class="v">⅓</div><div class="l">حصة المرأة في القوائم</div><div class="s">خُفّضت من النصف</div></div>
+  </div>
+
+  <p>دخل الاقتراع بمنظومة قانونية جديدة (قانون الانتخابات المعدّل وقانون الأحزاب) أعادت تشكيل قواعد اللعبة على نحو لافت:</p>
+
+  <div class="tbl-wrap"><table>
+    <thead><tr><th>القاعدة الجديدة</th><th>المضمون</th><th>الأثر السياسي</th></tr></thead>
+    <tbody>
+      <tr><td><strong>توزيع المقاعد</strong></td><td>مقعد لكل 120 ألف نسمة + مقعد لكل 60 ألف متبقية، بحدّ أدنى مقعدين للولاية</td><td>تعزيز تمثيل الولايات الصغيرة والمستحدثة، وإعادة ضبط أوزان الكبرى.</td></tr>
+      <tr><td><strong>المادة 200</strong></td><td>منع ترشّح المتورطين في الفساد و«تداخل المال بالسياسة» مع حق الطعن</td><td>أداة «مصفاة» استُبعد بموجبها مئات المترشحين من كل الأطياف.</td></tr>
+      <tr><td><strong>حظر الترحال السياسي (م. 24)</strong></td><td>تجريد النائب من عهدته إذا غيّر طوعاً انتماءه الحزبي</td><td>تقييد حركة النواب بعد الاقتراع وتثبيت الكتل.</td></tr>
+      <tr><td><strong>إعادة هيكلة السلطة المستقلة</strong></td><td>تقليص أعضاء مجلسها من 20 إلى 10، وفصل الصلاحيات التنظيمية عن اللوجيستية</td><td>معالجة اختلالات تقنية ظهرت في رئاسيات 2024.</td></tr>
+      <tr><td><strong>تهديد حلّ الأحزاب الغائبة</strong></td><td>حلّ أي حزب يغيب عن انتخابين تشريعيين متتاليين</td><td>دافع رئيسي وراء عودة أحزاب المعارضة إلى المنافسة.</td></tr>
+    </tbody>
+  </table></div>
+
+  <div class="callout">الأثر العملي لهذه القواعد أن الحملة الوطنية تصنع <strong>صورة</strong> الحزب، بينما يحسم المقعد في الغالب مرشح معروف محلياً وشبكة بلدية وقدرة على الحشد يوم الاقتراع. «القوة التنظيمية» تتفوّق على «الانتشار الرقمي» وحده.</div>
+
+  <div class="pagenum">4</div>
+</section>
+</div>
+
+<div class="page">
+<section class="frame" id="baseline">
+  <div class="datestamp">27 / 06 / 2026</div>
+  <div class="sec-head"><div class="idx">5</div><div><h2>خط الأساس: نتائج 2021</h2><div class="en">2021 BASELINE</div></div></div>
+
+  <p class="lead">تمثّل نتائج 2021 المرجع الأقرب لقراءة 2026. شارك 28 حزباً بإجمالي 22,554 مترشحاً، وبلغت المشاركة 23.0% — الأدنى تاريخياً — إذ صوّت نحو 5.6 ملايين من أصل 24 مليوناً، مع أكثر من مليون صوت ملغى. هذه البنية تفسّر كيف تحقق الأحزاب المنظمة نتائج تفوق وزنها الشعبي العام.</p>
+
+  <div class="chart-box">
+    <div class="ttl">توزيع مقاعد المجلس الشعبي الوطني — 2021 (النتائج النهائية)</div>
+    <div class="cap">المصدر: الاتحاد البرلماني الدولي (Parline) بعد إعلان المحكمة الدستورية · المجموع 407</div>
+    <div class="grid g2" style="align-items:center">
+      <svg viewBox="0 0 220 220" width="210" style="margin:0 auto;display:block">
+        <g transform="translate(110,110)">
+          <circle r="74" fill="none" stroke="#15130e" stroke-width="34"/>
+          <circle r="74" fill="none" stroke="#c9a24b" stroke-width="34" stroke-dasharray="111.9 352.9" transform="rotate(-90)"/>
+          <circle r="74" fill="none" stroke="#bf5640" stroke-width="34" stroke-dasharray="95.9 368.8" stroke-dashoffset="-111.9" transform="rotate(-90)"/>
+          <circle r="74" fill="none" stroke="#9a7b2e" stroke-width="34" stroke-dasharray="74.2 390.6" stroke-dashoffset="-207.8" transform="rotate(-90)"/>
+          <circle r="74" fill="none" stroke="#b5863a" stroke-width="34" stroke-dasharray="66.2 398.6" stroke-dashoffset="-282" transform="rotate(-90)"/>
+          <circle r="74" fill="none" stroke="#5b7fa6" stroke-width="34" stroke-dasharray="54.8 409.9" stroke-dashoffset="-348.2" transform="rotate(-90)"/>
+          <circle r="74" fill="none" stroke="#5a8f63" stroke-width="34" stroke-dasharray="44.5 420.2" stroke-dashoffset="-403" transform="rotate(-90)"/>
+          <circle r="74" fill="none" stroke="#6b6657" stroke-width="34" stroke-dasharray="17.1 447.6" stroke-dashoffset="-447.5" transform="rotate(-90)"/>
+          <text y="-5" text-anchor="middle" fill="#e7c66f" font-size="25" font-weight="800" font-family="Noto Kufi Arabic">407</text>
+          <text y="14" text-anchor="middle" fill="#8a8474" font-size="10.5">مقعداً</text>
+        </g>
+      </svg>
+      <div class="legend" style="flex-direction:column;gap:8px">
+        <span><i style="background:#c9a24b"></i> جبهة التحرير الوطني — 98</span>
+        <span><i style="background:#bf5640"></i> المستقلون — 84</span>
+        <span><i style="background:#9a7b2e"></i> حركة مجتمع السلم — 65</span>
+        <span><i style="background:#b5863a"></i> التجمع الوطني الديمقراطي — 58</span>
+        <span><i style="background:#5b7fa6"></i> جبهة المستقبل — 48</span>
+        <span><i style="background:#5a8f63"></i> حركة البناء الوطني — 39</span>
+        <span><i style="background:#6b6657"></i> أحزاب صغيرة — ~15</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="callout warn">الدلالة المركزية: حمس لم تكن هامشاً (ثانية بـ65 مقعداً) لكنها لم تقترب من الأغلبية. والانتقال إلى 204 مقاعد يعني أكثر من ثلاثة أضعاف حصتها — قفزة لا تدعمها المؤشرات. أما التحسّن إلى نطاق 75–85 فممكن بشروط تعبئة مناسبة.</div>
+
+  <div class="pagenum">5</div>
+</section>
+</div>
+
+<div class="page">
+<section class="frame" id="diaspora">
+  <div class="datestamp">27 / 06 / 2026</div>
+  <div class="sec-head"><div class="idx">6</div><div><h2>دائرة الجالية بالخارج: 12 مقعداً</h2><div class="en">THE DIASPORA CONSTITUENCY</div></div></div>
+
+  <p class="lead">من أبرز مستجدات 2026 رفع تمثيل الجالية الوطنية بالخارج من 8 إلى <strong>12 مقعداً</strong> في المجلس الشعبي الوطني، بموجب المرسوم التنفيذي 26-165. تُنظَّم الدائرة عبر ثماني مناطق جغرافية تغطي القارات، ويبلغ تعداد هيئتها الناخبة <strong>854,285 ناخباً</strong>، أغلبهم في فرنسا. وقد انطلق اقتراعهم مبكراً يوم 27 يونيو ويمتد حتى يوم الاقتراع الداخلي في 2 يوليو.</p>
+
+  <div class="grid g4" style="margin:20px 0">
+    <div class="card stat"><div class="v">12</div><div class="l">مقعداً للجالية</div><div class="s">كانت 8 في 2021</div></div>
+    <div class="card stat"><div class="v">854K</div><div class="l">ناخب بالخارج</div><div class="s">8 مناطق</div></div>
+    <div class="card stat"><div class="v">66</div><div class="l">قائمة متنافسة</div><div class="s">528 مترشحاً</div></div>
+    <div class="card stat"><div class="v">439</div><div class="l">مكتب اقتراع</div><div class="s">عبر السفارات والقنصليات</div></div>
+  </div>
+
+  <div class="eyebrow">المناطق الجغرافية الثماني ومراكز إيداع الترشّح</div>
+  <div class="grid g2">
+    <div class="zone"><div><div class="zn">فرنسا — باريس</div><div class="zc">أكبر تجمّع للجالية · قنصلية باريس</div></div><div class="zs">FR</div></div>
+    <div class="zone"><div><div class="zn">فرنسا — ليل</div><div class="zc">شمال فرنسا · قنصلية ليل</div></div><div class="zs">FR</div></div>
+    <div class="zone"><div><div class="zn">فرنسا — مرسيليا</div><div class="zc">جنوب فرنسا · قنصلية مرسيليا</div></div><div class="zs">FR</div></div>
+    <div class="zone"><div><div class="zn">تونس</div><div class="zc">المغرب العربي · سفارة تونس</div></div><div class="zs">TN</div></div>
+    <div class="zone"><div><div class="zn">واشنطن</div><div class="zc">الأمريكتان · سفارة الولايات المتحدة</div></div><div class="zs">US</div></div>
+    <div class="zone"><div><div class="zn">الدوحة</div><div class="zc">الخليج وآسيا · سفارة قطر</div></div><div class="zs">QA</div></div>
+    <div class="zone"><div><div class="zn">بروكسل</div><div class="zc">أوروبا الغربية · سفارة بلجيكا</div></div><div class="zs">BE</div></div>
+    <div class="zone"><div><div class="zn">مدريد</div><div class="zc">جنوب أوروبا · سفارة إسبانيا</div></div><div class="zs">ES</div></div>
+  </div>
+
+  <div class="callout">تتركّز ثلاث من المناطق الثماني في فرنسا وحدها، ما يعكس ثقل الجالية هناك ويجعلها ساحة تنافس محتدمة. غير أن العبرة بالمشاركة الفعلية: فالجالية تاريخياً أكثر انفتاحاً على خطاب المعارضة، لكن نسب إقبالها تبقى متواضعة، ما يبقي وزن المقاعد الاثني عشر رمزياً بقدر ما هو عددي.</div>
+
+  <p class="muted" style="font-size:13.5px">الاستحقاق محكوم أيضاً بـ«الصمت الانتخابي» الذي يبدأ قبل 72 ساعة من الاقتراع، فتُمنع كل الدعاية ونشر استطلاعات الرأي حتى إغلاق الصناديق.</p>
+
+  <div class="pagenum">6</div>
+</section>
+</div>
+
+<div class="page">
+<section class="frame" id="landscape">
+  <div class="datestamp">27 / 06 / 2026</div>
+  <div class="sec-head"><div class="idx">7</div><div><h2>المشهد التنافسي 2026 وعودة المعارضة</h2><div class="en">THE COMPETITIVE LANDSCAPE</div></div></div>
+
+  <p class="lead">يتنافس نحو 10.7 آلاف مترشح عبر 854 قائمة حزبية ومستقلة. ويتمحور السباق حول أربعة أحزاب موالية كبرى تسيطر على البرلمان المنتهية ولايته (2021–2026)، في مواجهة أربعة أحزاب معارضة عادت بعد سنوات من المقاطعة، إضافة إلى كتلة المستقلين والتيار الإسلامي.</p>
+
+  <div class="grid g2">
+    <div class="card"><h4 style="color:#e7c66f">كتلة الموالاة الأربع</h4>
+      <p class="muted" style="margin:0;font-size:13.5px">جبهة التحرير الوطني، التجمع الوطني الديمقراطي، حركة البناء الوطني، وجبهة المستقبل. سيطرت على الولاية المنقضية وتراهن على الاستمرارية والشبكات المحلية والتنمية.</p></div>
+    <div class="card"><h4 style="color:#8fb1d6">كتلة المعارضة العائدة</h4>
+      <p class="muted" style="margin:0;font-size:13.5px">جبهة القوى الاشتراكية (أقدم حزب معارض)، حزب العمال، التجمع من أجل الثقافة والديمقراطية، وجيل جديد. عادت للمنافسة بعد مقاطعة 2021، مدفوعة جزئياً بتهديد قانون حلّ الأحزاب الغائبة.</p></div>
+  </div>
+
+  <p style="margin-top:16px">يتوزّع المشهد على خمس عائلات سياسية متمايزة، تتنافس على قواعد متداخلة:</p>
+  <div class="tbl-wrap"><table>
+    <thead><tr><th>العائلة</th><th>أبرز مكوّناتها</th><th>مصدر القوة الأساسي</th></tr></thead>
+    <tbody>
+      <tr><td><strong>السلطة التاريخية</strong></td><td>جبهة التحرير، التجمع الوطني الديمقراطي</td><td>الشبكات المحلية والخبرة الانتخابية واستيعاب الأعيان.</td></tr>
+      <tr><td><strong>الوسط الوطني</strong></td><td>جبهة المستقبل، صوت الشعب</td><td>تقديم نفسها كبديل غير صدامي بين السلطة والمعارضة.</td></tr>
+      <tr><td><strong>الإسلاميون القانونيون</strong></td><td>حمس، البناء الوطني، العدالة والتنمية</td><td>التنظيم والقاعدة المحافظة؛ يضعفها تشتّت الأصوات بينها.</td></tr>
+      <tr><td><strong>المعارضة الديمقراطية</strong></td><td>جبهة القوى الاشتراكية، حزب العمال، RCD، جيل جديد</td><td>الشرعية التاريخية والرمزية والحضور المناطقي.</td></tr>
+      <tr><td><strong>المستقلون</strong></td><td>قوائم محلية وأعيان وشبكات مهنية</td><td>المرونة المحلية وتفادي كلفة الانتماء الحزبي.</td></tr>
+    </tbody>
+  </table></div>
+
+  <p>طغت على الحملة <strong>الملفات الاقتصادية والاجتماعية</strong> — القدرة الشرائية، التشغيل، ودعم الاستثمار — في ظل توقعات صندوق النقد الدولي بتباطؤ النمو إلى نحو 3.1% في 2026. وتجعل كل القوى، موالاةً ومعارضةً، استعادة ثقة الناخب ورفع المشاركة محوراً أساسياً، إدراكاً أن نجاح الاقتراع يُقاس بنسبة الإقبال لا بعدد المقاعد وحده.</p>
+
+  <div class="pagenum">7</div>
+</section>
+</div>
+
+<div class="page">
+<section class="frame" id="exclusion">
+  <div class="datestamp">27 / 06 / 2026</div>
+  <div class="sec-head"><div class="idx">8</div><div><h2>أزمة الإقصاء والمادة 200 ونزاهة العملية</h2><div class="en">THE EXCLUSION CONTROVERSY</div></div></div>
+
+  <p class="lead">شكّل استبعاد مئات المترشحين أبرز تطورات الأسابيع الأولى للحملة. فقد طالت «المصفاة الأمنية» — المستندة إلى المادة 200 و«شبهة المال الفاسد وتغلغله في السياسة» — كل الأطياف دون استثناء: الإسلامية واليسارية والوطنية، الموالاة والمعارضة، وحتى المستقلين، في مشهد لم تعرفه انتخابات سابقة.</p>
+
+  <div class="grid g3" style="margin:18px 0">
+    <div class="card"><h4 style="font-size:15px">الأساس القانوني</h4><p class="muted" style="margin:0;font-size:13px">المادة 200 تمنع ترشّح المتورطين في الفساد أو تداخل المال بالسياسة، مع ضمان حق الطعن القضائي — في امتداد لنهج السلطة بعد حراك 2019.</p></div>
+    <div class="card"><h4 style="font-size:15px">الجدل المثار</h4><p class="muted" style="margin:0;font-size:13px">يرى منتقدون أنها قد تتحوّل من أداة نزاهة إلى «بوابة إقصاء سياسي»، فيما تؤكد السلطة استنادها إلى شبهات فساد موثّقة.</p></div>
+    <div class="card"><h4 style="font-size:15px">شكاوى المعارضة</h4><p class="muted" style="margin:0;font-size:13px">اشتكت أحزاب مثل جيل جديد وجبهة القوى الاشتراكية من «شلل إداري» وعراقيل في التصديق على التوقيعات في بعض الولايات.</p></div>
+  </div>
+
+  <p>على المستوى الإجرائي، يُعفى الحزب من جمع التوقيعات إذا حقق سابقاً أكثر من 4% من الأصوات في الدائرة أو امتلك 10 نواب على الأقل، فيما تخضع القوائم الحرة لشرط التوقيعات نفسه. وقد أثار هذا «الفلتر» مخاوف من تعميق العزوف، وسط ما رصدته الصحافة من «عدم اهتمام لافت» لدى قطاع من المواطنين تجاه الاستحقاق.</p>
+
+  <div class="callout warn">عملياً، يحوّل هذا الجدل اقتراع 2026 إلى ما يشبه <strong>اختباراً غير مباشر لقواعد العمل السياسي نفسها</strong>: لا يُقاس نجاحه بعدد المقاعد فحسب، بل بثلاثة مؤشرات مترابطة — حجم المشاركة، مآل الطعون على الإقصاءات، وقدرة المعارضة العائدة على تحويل عودتها إلى مكاسب فعلية.</div>
+
+  <div class="pagenum">8</div>
+</section>
+</div>
+
+<div class="page">
+<section class="frame" id="chances">
+  <div class="datestamp">27 / 06 / 2026</div>
+  <div class="sec-head"><div class="idx">9</div><div><h2>تحليل فرص الأحزاب والكتل</h2><div class="en">PARTY PROSPECTS</div></div></div>
+
+  <p class="lead">تعتمد الفرص على ستة متغيرات: الإرث الانتخابي، الانتشار الجغرافي، جودة المرشحين المحليين، العلاقة بالسلطة، التعبئة يوم الاقتراع، وإدارة الانشقاقات. وفيما يلي تقدير نطاقي احتمالي — لا توقع رقمي — وفق المعطيات المتاحة قبل الاقتراع.</p>
+
+  <div class="chart-box">
+    <div class="ttl">النطاقات التقديرية للمقاعد — 2026</div>
+    <div class="cap">تقدير هيسبيريديس الاحتمالي · الشريط = النطاق الأدنى–الأعلى · النقطة البيضاء = مرجع 2021</div>
+    <svg viewBox="0 0 620 300" width="100%">
+      <g stroke="#222019"><line x1="170" y1="18" x2="170" y2="268"/><line x1="280" y1="18" x2="280" y2="268"/><line x1="390" y1="18" x2="390" y2="268"/><line x1="500" y1="18" x2="500" y2="268"/></g>
+      <g fill="#8a8474" font-size="10" text-anchor="middle"><text x="170" y="283">40</text><text x="280" y="283">70</text><text x="390" y="283">100</text><text x="500" y="283">130</text></g>
+      <g font-size="12.5" fill="#bdb6a4" text-anchor="end">
+        <text x="150" y="42">جبهة التحرير</text><text x="150" y="76">المستقلون</text><text x="150" y="110">حركة مجتمع السلم</text>
+        <text x="150" y="144">التجمع الوطني الديمقراطي</text><text x="150" y="178">جبهة المستقبل</text><text x="150" y="212">حركة البناء الوطني</text>
+        <text x="150" y="246">المعارضة العائدة</text>
+      </g>
+      <g>
+        <rect x="372" y="32" width="110" height="15" rx="7.5" fill="#c9a24b"/><circle cx="420" cy="39.5" r="4" fill="#fff" stroke="#070706"/>
+        <rect x="299" y="66" width="128" height="15" rx="7.5" fill="#bf5640"/><circle cx="368" cy="73.5" r="4" fill="#fff" stroke="#070706"/>
+        <rect x="262" y="100" width="110" height="15" rx="7.5" fill="#9a7b2e"/><circle cx="299" cy="107.5" r="4" fill="#fff" stroke="#070706"/>
+        <rect x="225" y="134" width="92" height="15" rx="7.5" fill="#b5863a"/><circle cx="273" cy="141.5" r="4" fill="#fff" stroke="#070706"/>
+        <rect x="188" y="168" width="92" height="15" rx="7.5" fill="#5b7fa6"/><circle cx="236" cy="175.5" r="4" fill="#fff" stroke="#070706"/>
+        <rect x="163" y="202" width="81" height="15" rx="7.5" fill="#5a8f63"/><circle cx="203" cy="209.5" r="4" fill="#fff" stroke="#070706"/>
+        <rect x="89" y="236" width="74" height="15" rx="7.5" fill="#6b6657"/>
+      </g>
+      <g font-size="10.5" fill="#ece7da" text-anchor="middle">
+        <text x="427" y="44">85–115</text><text x="363" y="78">65–100</text><text x="317" y="112">55–85</text>
+        <text x="271" y="146">45–70</text><text x="234" y="180">35–60</text><text x="203" y="214">28–50</text><text x="126" y="248">10–30</text>
+      </g>
+    </svg>
+  </div>
+
+  <div class="tbl-wrap"><table>
+    <thead><tr><th>الحزب/الكتلة</th><th>مصادر القوة</th><th>مصادر الضعف</th><th class="t-center">نطاق</th><th class="t-center">فرص الصدارة</th></tr></thead>
+    <tbody>
+      <tr><td><strong>جبهة التحرير الوطني</strong></td><td>تاريخ الدولة، شبكة محلية، استقطاب الأعيان</td><td>صورة الحزب القديم، منافسة المستقلين</td><td class="t-center"><span class="num">85–115</span></td><td class="t-center"><span class="b b-high">مرتفعة</span></td></tr>
+      <tr><td><strong>المستقلون</strong></td><td>مرونة محلية، أعيان، تفادي كلفة الأحزاب</td><td>تشتت، غياب برنامج وطني موحّد</td><td class="t-center"><span class="num">65–100</span></td><td class="t-center"><span class="b b-high">كتلة مفاوضة</span></td></tr>
+      <tr><td><strong>حركة مجتمع السلم</strong></td><td>تنظيم، قاعدة محافظة، خبرة برلمانية</td><td>تشتت الإسلاميين، سقف الثقة</td><td class="t-center"><span class="num">55–85</span></td><td class="t-center"><span class="b b-mid">ضمن أول ثلاث</span></td></tr>
+      <tr><td><strong>التجمع الوطني الديمقراطي</strong></td><td>شبكات إدارية، حضور بلدي وولائي</td><td>صورة مرتبطة بالمنظومة</td><td class="t-center"><span class="num">45–70</span></td><td class="t-center"><span class="b b-mid">متوسطة–مرتفعة</span></td></tr>
+      <tr><td><strong>جبهة المستقبل</strong></td><td>خطاب وسطي غير صدامي</td><td>اعتماد على الشخصيات المحلية</td><td class="t-center"><span class="num">35–60</span></td><td class="t-center"><span class="b b-neutral">كتلة ترجيح</span></td></tr>
+      <tr><td><strong>حركة البناء الوطني</strong></td><td>خط إسلامي وطني، قيادة معروفة</td><td>مزاحمة حمس على القاعدة المحافظة</td><td class="t-center"><span class="num">28–50</span></td><td class="t-center"><span class="b b-neutral">متوسطة</span></td></tr>
+      <tr><td><strong>المعارضة العائدة</strong></td><td>شرعية تاريخية، حضور مناطقي</td><td>محدودية الانتشار، العتبة، إرث المقاطعة</td><td class="t-center"><span class="num">10–30</span></td><td class="t-center"><span class="b b-low">رمزية</span></td></tr>
+    </tbody>
+  </table></div>
+  <p class="muted" style="font-size:12.5px">مجموع الحدود العليا يتجاوز 407 لأن هذه نطاقات احتمالية مستقلة لكل كتلة لا توزيع مغلق؛ يتحقق طرف واحد من كل نطاق فعلياً، ويعوّض ارتفاع كتلة انخفاض أخرى.</p>
+
+  <div class="pagenum">9</div>
+</section>
+</div>
+
+<div class="page">
+<section class="frame" id="msp">
+  <div class="datestamp">27 / 06 / 2026</div>
+  <div class="sec-head"><div class="idx">10</div><div><h2>حركة مجتمع السلم: تفكيك الحظوظ</h2><div class="en">MSP · DECONSTRUCTING THE ODDS</div></div></div>
+
+  <p class="lead">حمس هي القوة الإسلامية القانونية الأكثر تنظيماً، وثاني أكبر حزب في 2021 بـ65 مقعداً. تخوض 2026 بقيادة عبد العالي حساني شريف وبخطاب «الكفاءة والمصداقية» و«القيم الوطنية» — خطاب محافظ غير صدامي منسجم مع مسارها في المشاركة القانونية. لكن «الفوز» يحمل أربعة معانٍ، لكل منها احتمال مختلف.</p>
+
+  <div class="chart-box">
+    <div class="ttl">تفكيك «فوز حمس» — احتمالية كل معنى</div>
+    <div class="cap">تقدير هيسبيريديس الاحتمالي · النسب ليست متعارضة بالضرورة</div>
+    <div style="margin-top:6px">
+      <div class="scenario"><div class="top"><b>البقاء ضمن أول ثلاث كتل</b><span class="pct">~60%</span></div><div class="sc-track"><div class="sc-fill" data-w="60"></div></div></div>
+      <div class="scenario"><div class="top"><b>تحسين المقاعد عن 2021</b><span class="pct">~45%</span></div><div class="sc-track"><div class="sc-fill" data-w="45"></div></div></div>
+      <div class="scenario"><div class="top"><b>بلوغ المرتبة الأولى دون أغلبية</b><span class="pct">~12%</span></div><div class="sc-track"><div class="sc-fill" data-w="12"></div></div></div>
+      <div class="scenario"><div class="top"><b>أغلبية مطلقة (204+)</b><span class="pct">~3%</span></div><div class="sc-track"><div class="sc-fill" data-w="3"></div></div></div>
+    </div>
+  </div>
+
+  <div class="tbl-wrap"><table>
+    <thead><tr><th>معنى الفوز</th><th class="t-center">تقدير</th><th class="t-center">الحكم</th><th>الشرح</th></tr></thead>
+    <tbody>
+      <tr><td><strong>أغلبية مطلقة (204+)</strong></td><td class="t-center"><span class="num">2–5%</span></td><td class="t-center"><span class="b b-low">ضعيف جداً</span></td><td>قفزة من 65 إلى 204+ لا تدعمها أي مؤشرات.</td></tr>
+      <tr><td><strong>المرتبة الأولى دون أغلبية</strong></td><td class="t-center"><span class="num">10–15%</span></td><td class="t-center"><span class="b b-low">محدود</span></td><td>يتطلب تراجع الجبهة والمستقلين والتجمع معاً.</td></tr>
+      <tr><td><strong>ضمن أول ثلاث كتل</strong></td><td class="t-center"><span class="num">55–65%</span></td><td class="t-center"><span class="b b-high">مرتفع</span></td><td>بفضل التنظيم ونتيجة 2021 وموقعها كأبرز حزب إسلامي.</td></tr>
+      <tr><td><strong>تحسين المقاعد</strong></td><td class="t-center"><span class="num">40–50%</span></td><td class="t-center"><span class="b b-mid">متوسط</span></td><td>مرتبط بالمشاركة وجودة القوائم وتماسك القاعدة.</td></tr>
+    </tbody>
+  </table></div>
+
+  <div class="eyebrow">العقبات الثلاث</div>
+  <div class="grid g3">
+    <div class="card"><h4 style="font-size:14.5px">تشتت الإسلاميين</h4><p class="muted" style="margin:0;font-size:13px">توزّع القاعدة المحافظة بين حمس والبناء والعدالة والتنمية يبدّد المقاعد عبر العتبة.</p></div>
+    <div class="card"><h4 style="font-size:14.5px">الحساسية التاريخية</h4><p class="muted" style="margin:0;font-size:13px">إرث العشرية السوداء يُبقي حذراً مجتمعياً تجاه الإسلام السياسي لدى شريحة من الناخبين.</p></div>
+    <div class="card"><h4 style="font-size:14.5px">إرث المشاركة الحكومية</h4><p class="muted" style="margin:0;font-size:13px">مشاركتها السابقة في حكومات أضعفت صورتها كمعارضة نقية.</p></div>
+  </div>
+
+  <div class="callout">السقف الواقعي لحمس في هذه الدورة تعزيز موقعها كقوة تفاوضية ومعارضة محافظة منظمة، وربما الاقتراب من صدارة الكتل إذا جاء الاقتراع منخفض المشاركة ومشتتاً لدى خصومها — لا الأغلبية المنفردة.</div>
+
+  <div class="pagenum">10</div>
+</section>
+</div>
+
+<div class="page">
+<section class="frame" id="independents">
+  <div class="datestamp">27 / 06 / 2026</div>
+  <div class="sec-head"><div class="idx">11</div><div><h2>المستقلون: المتغير الحاسم</h2><div class="en">INDEPENDENTS · THE DECISIVE VARIABLE</div></div></div>
+
+  <p class="lead">لا يمكن قراءة البرلمان الجزائري عبر الأحزاب وحدها. القوائم المستقلة قد تكون أداة لتصريف طموحات محلية، أو امتداداً غير مباشر لشبكات قريبة من السلطة أو أعيان محليين. ولهذا فإن أي قراءة تقتصر على جبهة التحرير والتجمع وحمس ستفشل في رسم البرلمان الفعلي.</p>
+
+  <div class="grid g2" style="align-items:center;margin:20px 0">
+    <div class="card stat" style="background:linear-gradient(180deg,rgba(191,86,64,.1),#0c0c0b)"><div class="v" style="background:linear-gradient(180deg,#e08a72,#bf5640);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent">84</div><div class="l">مقاعد المستقلين 2021</div><div class="s">≈ قوة حزبين متوسطين</div></div>
+    <div><p style="margin:0">تجعل القوائم المفتوحة شخصية المرشح ذات وزن كبير، ما يخلق مفارقة: الحزب القوي وطنياً قد يخسر دائرة بقائمة ضعيفة، بينما تفوز قائمة مستقلة إذا امتلكت أسماء محلية موثوقة. ولهذا يحتل المستقلون موقعاً مفصلياً في تقدير توزيع المقاعد، دون أن يكونوا بالضرورة كتلة معارضة.</p></div>
+  </div>
+
+  <div class="callout warn">إذا تكررت قوة المستقلين في 2026، فإنهم سيمنعون أي حزب من الهيمنة المنفردة، وسيشكّلون الخزان الأساسي لبناء الأغلبية البرلمانية اللاحقة عبر التحالفات.</div>
+
+  <div class="pagenum">11</div>
+</section>
+</div>
+
+<div class="page">
+<section class="frame" id="risk">
+  <div class="datestamp">27 / 06 / 2026</div>
+  <div class="sec-head"><div class="idx">12</div><div><h2>لوحة مؤشرات المخاطر الانتخابية</h2><div class="en">ELECTORAL RISK DASHBOARD</div></div></div>
+
+  <p class="lead">تقييم مركّب على مقياس 0–10 لعشرة مؤشرات تحكم مناخ الاقتراع. تقدير هيسبيريديس: <strong>10 = خطر مرتفع جداً · 0 = خطر محدود</strong>. كل مؤشر مشفوع بالاتجاه مقارنةً بدورة 2021.</p>
+
+  <div class="legend">
+    <span><i style="background:#5a8f63"></i> 0–3 منخفض</span><span><i style="background:#cf9a3a"></i> 4–6 متوسط</span><span><i style="background:#bf5640"></i> 7–10 مرتفع</span>
+    <span style="margin-right:auto"><span class="trend-up">▲</span> تدهور · <span class="trend-down">▼</span> تحسّن · <span class="trend-flat">●</span> مستقر</span>
+  </div>
+
+  <div style="margin:16px 0">
+    <div class="risk-row"><div class="risk-name">العزوف وضعف المشاركة</div><div class="risk-track"><div class="risk-fill" data-w="70" style="background:linear-gradient(90deg,#8a3a2a,#bf5640)"></div></div><div class="risk-val" style="color:#e08a72">7</div></div>
+    <div class="risk-row"><div class="risk-name">الضغط الاقتصادي/الاجتماعي</div><div class="risk-track"><div class="risk-fill" data-w="60" style="background:linear-gradient(90deg,#8a6a25,#cf9a3a)"></div></div><div class="risk-val" style="color:#e2b35e">6</div></div>
+    <div class="risk-row"><div class="risk-name">تشتت القاعدة المحافظة</div><div class="risk-track"><div class="risk-fill" data-w="60" style="background:linear-gradient(90deg,#8a6a25,#cf9a3a)"></div></div><div class="risk-val" style="color:#e2b35e">6</div></div>
+    <div class="risk-row"><div class="risk-name">خطر الطعون والإقصاءات</div><div class="risk-track"><div class="risk-fill" data-w="60" style="background:linear-gradient(90deg,#8a6a25,#cf9a3a)"></div></div><div class="risk-val" style="color:#e2b35e">6</div></div>
+    <div class="risk-row"><div class="risk-name">تنافسية المنافسة الحزبية</div><div class="risk-track"><div class="risk-fill" data-w="50" style="background:linear-gradient(90deg,#8a6a25,#cf9a3a)"></div></div><div class="risk-val" style="color:#e2b35e">5</div></div>
+    <div class="risk-row"><div class="risk-name">نزاهة وشفافية الإجراءات</div><div class="risk-track"><div class="risk-fill" data-w="50" style="background:linear-gradient(90deg,#8a6a25,#cf9a3a)"></div></div><div class="risk-val" style="color:#e2b35e">5</div></div>
+    <div class="risk-row"><div class="risk-name">الاستقرار السياسي للعملية</div><div class="risk-track"><div class="risk-fill" data-w="40" style="background:linear-gradient(90deg,#8a6a25,#cf9a3a)"></div></div><div class="risk-val" style="color:#e2b35e">4</div></div>
+    <div class="risk-row"><div class="risk-name">أثر التطورات الإقليمية</div><div class="risk-track"><div class="risk-fill" data-w="40" style="background:linear-gradient(90deg,#8a6a25,#cf9a3a)"></div></div><div class="risk-val" style="color:#e2b35e">4</div></div>
+    <div class="risk-row"><div class="risk-name">التهديد الأمني/الإرهابي</div><div class="risk-track"><div class="risk-fill" data-w="30" style="background:linear-gradient(90deg,#3f6647,#5a8f63)"></div></div><div class="risk-val" style="color:#88c293">3</div></div>
+    <div class="risk-row"><div class="risk-name">الاستقرار الأمني العام</div><div class="risk-track"><div class="risk-fill" data-w="30" style="background:linear-gradient(90deg,#3f6647,#5a8f63)"></div></div><div class="risk-val" style="color:#88c293">3</div></div>
+  </div>
+
+  <div class="tbl-wrap"><table>
+    <thead><tr><th>المؤشر</th><th class="t-center">التقييم</th><th>المبرر المختصر</th><th class="t-center">الاتجاه</th></tr></thead>
+    <tbody>
+      <tr><td>العزوف وضعف المشاركة</td><td class="t-center"><span class="num">7</span></td><td>إرث 23% في 2021 وهواجس متواصلة رغم حملات التعبئة.</td><td class="t-center trend-flat">● مستقر</td></tr>
+      <tr><td>الضغط الاقتصادي/الاجتماعي</td><td class="t-center"><span class="num">6</span></td><td>طغيان ملفات المعيشة والتشغيل وتباطؤ النمو المتوقع.</td><td class="t-center trend-up">▲ تدهور طفيف</td></tr>
+      <tr><td>خطر الطعون والإقصاءات</td><td class="t-center"><span class="num">6</span></td><td>استبعاد مئات المترشحين بموجب المادة 200 يغذّي الاعتراضات.</td><td class="t-center trend-up">▲ تدهور</td></tr>
+      <tr><td>الاستقرار السياسي للعملية</td><td class="t-center"><span class="num">4</span></td><td>إطار مضبوط مع عودة معارضة تخفّف من أزمة التمثيل.</td><td class="t-center trend-down">▼ تحسّن</td></tr>
+      <tr><td>التهديد الأمني/الإرهابي</td><td class="t-center"><span class="num">3</span></td><td>قبضة أمنية قوية ومراقبة حدودية مكثّفة تجاه الساحل.</td><td class="t-center trend-flat">● مستقر</td></tr>
+    </tbody>
+  </table></div>
+
+  <div class="pagenum">12</div>
+</section>
+</div>
+
+<div class="page">
+<section class="frame" id="scenarios">
+  <div class="datestamp">27 / 06 / 2026</div>
+  <div class="sec-head"><div class="idx">13</div><div><h2>السيناريوهات المرجحة ومؤشرات المتابعة</h2><div class="en">SCENARIOS &amp; INDICATORS TO WATCH</div></div></div>
+
+  <p class="lead">خمسة سيناريوهات لشكل البرلمان المقبل مع تقدير احتمالي لكل منها. الأول هو الأكثر اتساقاً مع بنية النظام النسبي ونتائج 2021.</p>
+
+  <div class="chart-box">
+    <div class="ttl">احتمالية السيناريوهات الخمسة</div>
+    <div class="cap">تقدير هيسبيريديس الاحتمالي · النطاقات تتداخل لأنها ليست متنافية تماماً</div>
+    <div style="margin-top:6px">
+      <div class="scenario"><div class="top"><b>1 · استمرار التوازن الموزّع</b><span class="pct">50–60%</span></div><div class="sc-track"><div class="sc-fill" data-w="55"></div></div></div>
+      <div class="scenario"><div class="top"><b>2 · تقدّم حمس دون أغلبية</b><span class="pct">20–25%</span></div><div class="sc-track"><div class="sc-fill" data-w="22"></div></div></div>
+      <div class="scenario"><div class="top"><b>3 · صعود المستقلين</b><span class="pct">15–20%</span></div><div class="sc-track"><div class="sc-fill" data-w="17"></div></div></div>
+      <div class="scenario"><div class="top"><b>5 · أزمة شرعية بمشاركة ضعيفة جداً</b><span class="pct">10–15%</span></div><div class="sc-track"><div class="sc-fill" data-w="12"></div></div></div>
+      <div class="scenario"><div class="top"><b>4 · مفاجأة كبرى لحزب واحد</b><span class="pct">5–10%</span></div><div class="sc-track"><div class="sc-fill" data-w="7"></div></div></div>
+    </div>
+  </div>
+
+  <div class="tbl-wrap"><table>
+    <thead><tr><th>السيناريو</th><th class="t-center">الاحتمال</th><th>الأثر</th></tr></thead>
+    <tbody>
+      <tr><td><strong>① استمرار التوازن الموزّع</strong></td><td class="t-center"><span class="b b-high">50–60%</span></td><td>الجبهة في الصدارة وبرلمان متعدد؛ أغلبية بَعدية بالائتلافات.</td></tr>
+      <tr><td><strong>② تقدّم حمس دون أغلبية</strong></td><td class="t-center"><span class="b b-mid">20–25%</span></td><td>حمس ثانية قوية دون تجاوز 100 غالباً؛ قوة تفاوضية لا حكم منفرد.</td></tr>
+      <tr><td><strong>③ صعود المستقلين</strong></td><td class="t-center"><span class="b b-mid">15–20%</span></td><td>برلمان أكثر تفككاً وتحالفات أكثر مرونة.</td></tr>
+      <tr><td><strong>④ مفاجأة لحزب واحد</strong></td><td class="t-center"><span class="b b-low">5–10%</span></td><td>مستبعد بسبب النظام النسبي وتعدد الدوائر.</td></tr>
+      <tr><td><strong>⑤ أزمة شرعية</strong></td><td class="t-center"><span class="b b-mid">10–15%</span></td><td>مشاركة شديدة الانخفاض أو طعون واسعة؛ نتائج قانونية ضعيفة التعبير.</td></tr>
+    </tbody>
+  </table></div>
+
+  <div class="eyebrow">مؤشرات المتابعة ليلة الاقتراع وما بعده</div>
+  <div class="tbl-wrap"><table>
+    <thead><tr><th>المؤشر</th><th>ما يُرصد</th><th>الدلالة</th></tr></thead>
+    <tbody>
+      <tr><td><strong>نسبة المشاركة</strong></td><td>أقل من 25%</td><td>تفيد الأحزاب المنظمة والمستقلين؛ تضيّق قاعدة الشرعية.</td></tr>
+      <tr><td><strong>أداء حمس في الكبرى</strong></td><td>الجزائر، وهران، سطيف، قسنطينة، البليدة</td><td>حضور متقدم هنا يوسّع كتلتها.</td></tr>
+      <tr><td><strong>تشتت الإسلاميين</strong></td><td>حمس / البناء / العدالة والتنمية</td><td>يزيد خسارة المقاعد عبر العتبة.</td></tr>
+      <tr><td><strong>قوة المستقلين</strong></td><td>قوائم محلية بأعيان معروفين</td><td>تمنع الصدارة الحزبية من التحول إلى أغلبية.</td></tr>
+      <tr><td><strong>مآل الطعون</strong></td><td>اعتراضات الإقصاء وما بعد الاقتراع</td><td>يؤثر على الشرعية السياسية حتى دون تغيير القانونية.</td></tr>
+      <tr><td><strong>مشاركة الجالية</strong></td><td>إقبال دوائر الخارج الاثنتي عشرة</td><td>مؤشر على عمق الصلة بين الدولة ومغتربيها.</td></tr>
+    </tbody>
+  </table></div>
+
+  <div class="callout">الخلاصة التحليلية: لن تكون تشريعيات 2026 لحظة انقلاب على الخريطة السياسية، بل محطة لإعادة توزيع محسوبة داخل نظام يحدّ من الاكتساح ويفتح الباب أمام ائتلافات بَعدية. الرهان الحقيقي ليس على هوية المتصدّر — المرجّح أنه جبهة التحرير — بل على نسبة المشاركة التي ستحدد شرعية البرلمان المقبل.</div>
+
+  <div class="pagenum">13</div>
+</section>
+</div>
+
+<div class="page">
+<section class="frame" id="refs">
+  <div class="datestamp">27 / 06 / 2026</div>
+  <div class="sec-head"><div class="idx">14</div><div><h2>المراجع</h2><div class="en">REFERENCES &amp; BIBLIOGRAPHY</div></div></div>
+
+  <ol class="refs">
+    <li>الاتحاد البرلماني الدولي (IPU) — Parline: الجزائر، المجلس الشعبي الوطني، نتائج انتخابات يونيو 2021 (النهائية).<span class="src-meta">data.ipu.org/parliament/DZ — accessed June 2026</span></li>
+    <li>ويكيبيديا (عربي) — «الانتخابات التشريعية الجزائرية 2026»: 407 مقاعد، 59 دائرة، النظام والعتبة.<span class="src-meta">ar.wikipedia.org — April 2026</span></li>
+    <li>الجزيرة نت — «العشرية السوداء: قصة سقوط الجزائر في مستنقع الدم»؛ والجزيرة نت — «كيف تغيرت الخريطة البرلمانية خلال 30 عاماً؟».<span class="src-meta">aljazeera.net — 2019 / 2021</span></li>
+    <li>إيلاف / الراكوبة — «العشرية السوداء: من حرب أهلية دامية إلى قانون الوئام المدني» (188 مقعداً للجبهة في الدور الأول).<span class="src-meta">elaph.com — 2025</span></li>
+    <li>الأناضول — «الجزائر: 6 انتخابات برلمانية خلال 30 عاماً» (التسلسل والنتائج).<span class="src-meta">aa.com.tr</span></li>
+    <li>السلطة الوطنية المستقلة للانتخابات — حصيلة ملفات الترشّح 2026 (10,168 داخلياً، 528 بالخارج) وتنظيم دائرة الجالية.<span class="src-meta">ina-elections.dz — May 2026</span></li>
+    <li>الشروق أونلاين — «كل ما يجب معرفته عن تنظيم الدائرة الانتخابية للجالية»: 12 مقعداً عبر 8 مناطق (مرسوم 26-165).<span class="src-meta">echoroukonline.com — May 2026</span></li>
+    <li>الجزائر اليوم — «انطلاق اقتراع الجالية الوطنية بالخارج» (854,285 ناخباً، 63,385 مكتباً داخلياً، 439 بالخارج، 66 قائمة).<span class="src-meta">aljazairalyoum.dz — June 2026</span></li>
+    <li>الجزائر اليوم — «خارطة برلمانية جديدة: 69 دائرة ورفع تمثيل الجالية» (395+12، الجزائر 31، سطيف 17، وهران 16).<span class="src-meta">aljazairalyoum.dz — April 2026</span></li>
+    <li>الشرق الأوسط — «خلفيات ومسوغات استبعاد المئات من ترشيحات اقتراع 2 يوليو» (المادة 200 والمصفاة الأمنية).<span class="src-meta">aawsat.com — June 2026</span></li>
+    <li>الشرق الأوسط — «الجزائر تعلن عن انتخابات برلمانية وسط عودة جماعية من المعارضة» (قانون الأحزاب، حصة المرأة ⅓، السلطة 20→10).<span class="src-meta">aawsat.com — April 2026</span></li>
+    <li>سبوتنيك عربي — «تشريعيات الجزائر 2026: الأحزاب تراهن على تحسين المعيشة واستحداث فرص العمل».<span class="src-meta">sarabic.ae — June 2026</span></li>
+    <li>France24 (عربي) — «جبهة التحرير الوطني يتصدر ونسبة المشاركة الأدنى تاريخياً» (23.03%، 5.6 ملايين مصوّت).<span class="src-meta">france24.com — June 2021</span></li>
+    <li>Reuters — “Algeria court confirms Tebboune re-elected with 84.30%” (سياق رئاسيات 2024).<span class="src-meta">reuters.com — September 2024</span></li>
+    <li>Dalia Ghanem — “The Shifting Foundations of Political Islam in Algeria”, Carnegie Endowment.<span class="src-meta">carnegieendowment.org — 2019</span></li>
+  </ol>
+
+  <div class="pagenum">14</div>
+</section>
+</div>
+
+
+<div class="foot">
+  <div class="rule"></div>
+  <div style="color:var(--gold);font-family:'Noto Kufi Arabic';font-weight:700;font-size:15px;margin-bottom:8px">مركز هيسبيريديس للدراسات الأمنية والاستراتيجية</div>
+  HESPERIDES CENTRE FOR SECURITY &amp; STRATEGIC STUDIES<br>
+  تقدير موقف استراتيجي · HCSS/DZ/SR-2026-06 · إصدار ما قبل الاقتراع · 27 يونيو 2026<br>
+  <span style="color:var(--ink-dim);font-size:11px">معدّ وفق منهجية OSINT للمتابعة والتحليل. التقديرات نطاقات احتمالية لا توقعات قطعية.</span>
+</div>
+
+
+<script>
+const prog=document.getElementById('prog');
+window.addEventListener('scroll',()=>{const h=document.documentElement;prog.style.width=(h.scrollTop)/(h.scrollHeight-h.clientHeight)*100+'%';});
+function openTOC(){document.getElementById('toc').classList.add('open');document.getElementById('ov').classList.add('show');}
+function closeTOC(){document.getElementById('toc').classList.remove('open');document.getElementById('ov').classList.remove('show');}
+document.querySelectorAll('.toc-drawer a').forEach(a=>a.addEventListener('click',closeTOC));
+const io=new IntersectionObserver((es)=>{es.forEach(e=>{if(e.isIntersecting){const el=e.target;if(el.dataset.w){el.style.width=el.dataset.w+'%';}io.unobserve(el);}});},{threshold:.4});
+window.addEventListener('load',()=>{
+  document.querySelectorAll('.risk-fill,.sc-fill').forEach(el=>io.observe(el));
+  const t=new Date('2026-07-02T08:00:00+01:00');const cd=document.getElementById('cdays');
+  if(cd){cd.textContent=Math.max(0,Math.ceil((t-new Date())/86400000));}
+});
+</script>
+</body>
+</html>
